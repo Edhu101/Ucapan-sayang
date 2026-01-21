@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Bucin Mode ON ❤️</title>
+<style>
+    body {
+        margin: 0;
+        padding: 0;
+        height: 100vh;
+        background: linear-gradient(135deg, #ff758c, #ff7eb3);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-family: 'Segoe UI', sans-serif;
+        color: white;
+        overflow: hidden;
+    }
+
+    .card {
+        background: rgba(255, 255, 255, 0.15);
+        backdrop-filter: blur(10px);
+        padding: 40px;
+        border-radius: 20px;
+        text-align: center;
+        box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+        animation: fadeIn 2s ease;
+    }
+
+    h1 {
+        font-size: 2.5em;
+        margin-bottom: 10px;
+    }
+
+    p {
+        font-size: 1.2em;
+        line-height: 1.6;
+    }
+
+    .heart {
+        font-size: 80px;
+        animation: heartbeat 1.2s infinite;
+        margin: 20px 0;
+    }
+
+    @keyframes heartbeat {
+        0% { transform: scale(1); }
+        25% { transform: scale(1.2); }
+        50% { transform: scale(1); }
+        75% { transform: scale(1.2); }
+        100% { transform: scale(1); }
+    }
+
+    @keyframes fadeIn {
+        from {
+            opacity: 0;
+            transform: translateY(30px);
+        }
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+
+    .footer {
+        margin-top: 20px;
+        font-size: 0.9em;
+        opacity: 0.8;
+    }
+</style>
+</head>
+<body>
+
+<div class="card">
+    <h1>Hai Kamu ❤️</h1>
+    <div class="heart">💖</div>
+    <p>
+        Aku nggak butuh alasan buat sayang kamu.<br>
+        Cukup kamu ada, itu sudah lebih dari cukup.
+    </p>
+    <p>
+        Dunia boleh ribut,<br>
+        tapi kalau sama kamu, semuanya terasa tenang.
+    </p>
+    <div class="footer">
+        — Dari aku yang selalu mikirin kamu 🥰
+    </div>
+</div>
+
+</body>
+</html>
